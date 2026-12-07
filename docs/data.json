@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-06T20:53:36.680492+00:00",
+ "generated_utc": "2026-12-07T02:11:32.454733+00:00",
  "local_timezone": "America/Indiana/Indianapolis",
  "group_size": 1,
  "latest_acceptable_date": "2027-03-31",
@@ -1799,6 +1799,6 @@
  },
  "recent": [],
  "fetch_errors": [
-  "h-4-regular: 403 Client Error: Forbidden for url: https://checkvisaslots.com/latest-us-visa-availability/h-4-regular/"
+  "h-4-regular: 402 Client Error: Payment Required for url: https://checkvisaslots.com/latest-us-visa-availability/h-4-regular/"
  ]
 }
